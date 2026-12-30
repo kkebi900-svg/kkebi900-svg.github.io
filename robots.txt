@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kkebi900-svg.github.io/sitemap.xml
