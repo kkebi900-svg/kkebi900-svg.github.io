@@ -429,6 +429,13 @@
     font-size: 13px;
     color: var(--ink-muted);
   }
+  .channel-link.featured {
+    grid-column: 1 / -1;
+    background: var(--brand);
+    border-color: var(--brand);
+  }
+  .channel-link.featured strong { color: var(--bg); }
+  .channel-link.featured span { color: var(--bg); opacity: 0.82; }
 
   .info-grid {
     display: grid;
@@ -616,6 +623,10 @@
       <a class="channel-link" href="https://land.naver.com/">
         <strong>네이버 부동산 매물 보기 ↗</strong>
         <span>아산정직한부동산 매물 검색 · 연결</span>
+      </a>
+      <a class="channel-link featured" href="https://blog.naver.com/jeonggikhan24" target="_blank" rel="noopener noreferrer">
+        <strong>네이버 블로그 매물 보기 ↗</strong>
+        <span>아산정직한공인중개사사무소 · 새 매물과 부동산 소식</span>
       </a>
       <a class="channel-link" href="https://map.kakao.com/link/search/%EC%B6%A9%EB%82%A8%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EB%B2%88%EC%98%81%EB%A1%9C216%EB%B2%88%EA%B8%B8%2012">
         <strong>카카오맵 길찾기 ↗</strong>
